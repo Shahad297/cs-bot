@@ -57,7 +57,8 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await send_welcome(update, context)
 
 # --- إعداد البوت ---
-TOKEN = "8352192416:AAHZH2Hr_bpbBc_x0IFf2L9d5cI90I7OMgk"
+import os
+TOKEN = os.environ['TOKEN']
 app = ApplicationBuilder().token(TOKEN).build()
 
 # --- المعالجات ---
